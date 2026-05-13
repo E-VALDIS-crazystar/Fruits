@@ -1,0 +1,37 @@
+.nav {
+
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin: 15px;
+    border-bottom: solid 1px black;
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.searchbar {
+    margin: 25px;
+}
+
+.posts p {
+
+    color: red;
+    font-size: 18px;
+}
+
+.create {
+
+    margin: 15px
+}
+
+.changes {
+
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
